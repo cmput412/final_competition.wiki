@@ -38,9 +38,13 @@ sudo apt-get install ros-kinetic-turtlebot
 ```
 SMACH: (http://wiki.ros.org/smach)
 ```
-sudo apt-get-install ros-kinetic-smach
+sudo apt-get install ros-kinetic-smach
 ```
-AR tag: (http://wiki.ros.org/ar_track_alvar)
+Tele-op with a controller: (http://wiki.ros.org/turtlebot_teleop)
+```
+sudo apt-get install ros-kinetic-turtlebot-teleop 
+```
+AR tag tracking: (http://wiki.ros.org/ar_track_alvar)
 ```
 sudo apt-get install ros-kinetic-ar-track-alvar
 ```
