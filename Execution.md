@@ -29,7 +29,10 @@ rosparam set /slam_gmapping/ymin -20.0
 
 rosrun gmapping slam_gmapping
 ```
-Now you should have two files: map.pgm and map.yaml. Rename these to my_map.pgm and my_map.yaml and copy them to /tmp to use them with our system, however we have included these two files in the repo if you're running the robot on the default course.
+Now you should have two files: map.pgm and map.yaml. Rename these to my_map.pgm and my_map.yaml and copy them to /tmp to use them with our system. However, we have included these two files in the repo if you're running the robot on the default course.
 
 NOTE: if you choose to remap, the waypoints at the start of the File will need to changed. 
+
+## Running the System
+
   
