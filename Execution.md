@@ -4,6 +4,8 @@ Before using our system, you need to map out the area. To do this, launch your r
 ```
 roscore
 roslaunch turtlebot_bringup minimal.launch
-roslaunch turtlebot_teleop Logitech.launch
+roslaunch turtlebot_teleop logitech.launch # To control your robot with a wireless Logitech controller
+                                           
+
 ```
 
