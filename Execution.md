@@ -47,4 +47,38 @@ cd ../src/
 chmod u+x StateMachine.py
 ./StateMachine.py
 ```
+# Course
+
+The robot will now run, provided it's on an appropriate course. The robot is current programmed to run the following:
+
+![Capture](https://user-images.githubusercontent.com/35321012/54699883-7d3c6b80-4af7-11e9-9f91-276e61b1e12d.PNG =250x250))
+
+
+### Location 1
+Here the robot will do a blob analysis to deter the number of pillars it sees and then give a number of beeps to indicate how many pillars there are.
+
+### Location 2
+Image of location 2:
+
+![shape](https://user-images.githubusercontent.com/35321012/53614670-efc0c800-3b97-11e9-9c14-46391cd100b8.PNG)
+
+The robot will once again count the number of objects it sees (in this case shapes) and give a corresponding number of beeps. However, it will also look for the green shape and remember which specific shape it is (circle, triangle, etc.) for later.
+
+### Location 3 
+
+There are three different sub-locations at location 3. Each has a red shape printed on a card, for example:
+
+![shape2](https://user-images.githubusercontent.com/35321012/53614815-6b227980-3b98-11e9-8a09-4f95448e18bb.PNG)
+
+If the shape matches the previous green shape, a beep is sounded. If not, the robot will continue it's search
+
+### Location 4
+
+Location 4 contains 8 different parking spots. This robot system will park at three of them: one denoted by an AR tag, one denoted by the shape seen in location 2 and one predetermined prior to run. The robot does a linear search for these three spots, and when they are found, a light signal is given: green for AR tag, orange for shape and red for the unmarked (predetermined spot). Once all three have been found, the robot exits and continues the course.
+
+Example of AR tags:
+![artags](https://user-images.githubusercontent.com/35321012/54700284-5468a600-4af8-11e9-82c2-c6a274554bf8.png)
+
+More detail on the inner workings of our system below.
+
   
