@@ -69,17 +69,15 @@ The robot will once again count the number of objects it sees (in this case shap
 
 There are three different sub-locations at location 3. Each has a red shape printed on a card, for example:
 
-![shape2](https://user-images.githubusercontent.com/35321012/53614815-6b227980-3b98-11e9-8a09-4f95448e18bb.PNG)
+<img src ="https://user-images.githubusercontent.com/35321012/53614815-6b227980-3b98-11e9-8a09-4f95448e18bb.PNG" width="300" />
 
 If the shape matches the previous green shape, a beep is sounded. If not, the robot will continue it's search
 
 ### Location 4
 
-Location 4 contains 8 different parking spots. This robot system will park at three of them: one denoted by an AR tag, one denoted by the shape seen in location 2 and one predetermined prior to run. The robot does a linear search for these three spots, and when they are found, a light signal is given: green for AR tag, orange for shape and red for the unmarked (predetermined spot). Once all three have been found, the robot exits and continues the course.
-
+Location 4 contains 8 different parking spots. The robot will search for, then park at a stall marked by the shape seen earlier. Then it will search for the box, and AR tag denoted goal for the box, then push the box to that spot.
 Example of AR tags:
-![artags](https://user-images.githubusercontent.com/35321012/54700284-5468a600-4af8-11e9-82c2-c6a274554bf8.png)
+<img src ="https://user-images.githubusercontent.com/35321012/54700284-5468a600-4af8-11e9-82c2-c6a274554bf8.png" width="300" />
 
-More detail on the inner workings of our system below.
 
   
