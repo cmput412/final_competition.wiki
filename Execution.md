@@ -34,10 +34,17 @@ Now you should have two files: map.pgm and map.yaml. Rename these to my_map.pgm 
 NOTE: if you choose to remap, the way points at the start of the StateMachine.py file will need to changed. 
 
 ## Running the System
-To run our system, launch the following nodes after connecting your computer to the mobile base, Xtion Pro and USB camera.
+To run our system, launch the following nodes after connecting your computer to the mobile base, Xtion Pro and USB camera (from the root directory of this repo).
 ```
 rosore
 roslaunch turtlebot_bringup minimal.launch
-roslaunch turtlebot_bringup 3
+roslaunch turtlebot_bringup 3dsensor.launch
+cd launch
+roslaunch amcl_demo2.launch
+roslaunch marker_track.launch
+roslaunch usb.launch 
+cd ../src/
+chmod u+x StateMachine.py
+./StateMachine.py
 ```
   
