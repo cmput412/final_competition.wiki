@@ -31,8 +31,13 @@ rosrun gmapping slam_gmapping
 ```
 Now you should have two files: map.pgm and map.yaml. Rename these to my_map.pgm and my_map.yaml and copy them to /tmp to use them with our system. However, we have included these two files in the repo if you're running the robot on the default course.
 
-NOTE: if you choose to remap, the waypoints at the start of the File will need to changed. 
+NOTE: if you choose to remap, the way points at the start of the StateMachine.py file will need to changed. 
 
 ## Running the System
-
+To run our system, launch the following nodes after connecting your computer to the mobile base, Xtion Pro and USB camera.
+```
+rosore
+roslaunch turtlebot_bringup minimal.launch
+roslaunch turtlebot_bringup 3
+```
   
