@@ -51,7 +51,7 @@ chmod u+x StateMachine.py
 
 The robot will now run, provided it's on an appropriate course. The robot is current programmed to run the following:
 
-![](https://user-images.githubusercontent.com/35321012/54699883-7d3c6b80-4af7-11e9-9f91-276e61b1e12d.PNG =250x250)
+![](https://user-images.githubusercontent.com/35321012/54699883-7d3c6b80-4af7-11e9-9f91-276e61b1e12d.PNG)
 
 
 ### Location 1
