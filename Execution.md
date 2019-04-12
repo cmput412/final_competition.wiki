@@ -61,7 +61,7 @@ Here the robot will do a blob analysis to deter the number of pillars it sees an
 Image of location 2:
 
 <img src ="https://user-images.githubusercontent.com/35321012/53614670-efc0c800-3b97-11e9-9c14-46391cd100b8.PNG"
- width="300" height="300" /> 
+ width="300" /> 
 
 The robot will once again count the number of objects it sees (in this case shapes) and give a corresponding number of beeps. However, it will also look for the green shape and remember which specific shape it is (circle, triangle, etc.) for later.
 
