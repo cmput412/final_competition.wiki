@@ -76,7 +76,7 @@ Location 4 contains 8 different parking spots. The robot will search for, then p
 
 Example of AR tags:
 
-<img src ="https://user-images.githubusercontent.com/35321012/54700284-5468a600-4af8-11e9-82c2-c6a274554bf8.png" width="300" />
+<img src ="https://user-images.githubusercontent.com/35321012/54700284-5468a600-4af8-11e9-82c2-c6a274554bf8.png" width="400" />
 
 Example of shape to look for:
 
