@@ -51,7 +51,7 @@ chmod u+x StateMachine.py
 
 The robot will now run, provided it's on an appropriate course. The robot is current programmed to run the following:
 
-<img src ="https://user-images.githubusercontent.com/35321012/54699883-7d3c6b80-4af7-11e9-9f91-276e61b1e12d.PNG"  width="300" height="300" />
+<img src ="https://user-images.githubusercontent.com/35321012/54699883-7d3c6b80-4af7-11e9-9f91-276e61b1e12d.PNG" />
 
 
 ### Location 1
@@ -60,7 +60,8 @@ Here the robot will do a blob analysis to deter the number of pillars it sees an
 ### Location 2
 Image of location 2:
 
-![shape](https://user-images.githubusercontent.com/35321012/53614670-efc0c800-3b97-11e9-9c14-46391cd100b8.PNG)
+<img src ="https://user-images.githubusercontent.com/35321012/53614670-efc0c800-3b97-11e9-9c14-46391cd100b8.PNG"
+ width="300" height="300" /> 
 
 The robot will once again count the number of objects it sees (in this case shapes) and give a corresponding number of beeps. However, it will also look for the green shape and remember which specific shape it is (circle, triangle, etc.) for later.
 
