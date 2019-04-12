@@ -66,3 +66,6 @@ git clone https://github.com/cmput412/final_competition.git
 ```
 
 It's very useful to get familiar with smach, as this system uses it extensively. A tutorial can be found at: http://wiki.ros.org/smach/Tutorials
+
+## Robot Assembly
+Follow the steps at https://imgur.com/a/PCgm7YN to configure your system
