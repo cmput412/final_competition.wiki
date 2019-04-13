@@ -36,11 +36,11 @@ NOTE: if you choose to remap, the way points at the start of the StateMachine.py
 ## Running the System
 To run our system, launch the following nodes after connecting your computer to the mobile base, Xtion Pro and USB camera (from the root directory of this repo).
 ```
-rosore
+roscore
 roslaunch turtlebot_bringup minimal.launch
 roslaunch turtlebot_bringup 3dsensor.launch
 cd launch
-roslaunch amcl_demo2.launch
+roslaunch amcl_demo.launch
 roslaunch marker_track.launch
 roslaunch usb.launch 
 cd ../src/
@@ -67,7 +67,7 @@ The robot will once again count the number of objects it sees (in this case shap
 
 ### Location 3 
 
-For this competition, we bypassed location 1 to save time. 
+For this competition, we bypassed location 3 to save time. 
 
 
 ### Location 4
