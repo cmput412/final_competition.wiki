@@ -56,7 +56,10 @@ AMCL: (http://wiki.ros.org/amcl)
 ```
 sudo apt-get install ros-kinetic-amcl
 ```
-
+usb_cam: (http://wiki.ros.org/usb_cam)
+```
+sudo apt-get install ros-kinetic-usb-cam
+```
 You'll also need OpenCV for computer vision libraries. Follow the instructions at the following link:
 https://www.learnopencv.com/install-opencv3-on-ubuntu/
 
