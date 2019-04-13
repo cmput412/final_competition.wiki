@@ -9,7 +9,7 @@ https://www.ubuntu.com/download/alternative-downloads
 
 http://wiki.ros.org/kinetic/Installation/Ubuntu
 
-To install python3 if you done already have it, open a terminal window and type:
+To install python3 if you don't already have it, open a terminal window and type:
 ```
 sudo apt-get update
 ```
