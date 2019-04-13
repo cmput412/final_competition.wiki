@@ -56,15 +56,15 @@ m2, cnts, hierarchy = cv2.findContours(thresh,cv2.RETR_EXTERNAL, cv2.CHAIN_APPRO
 ```
 We then use our shape detector class to can the contours and return the shape (if any) it sees.
 
-## Shape detector
+## Shape Detector
 Lastly, it's worth mentioning the helper class shape detector, we when given a contour, determines what shape it is through the openCV functions
 ```python
 peri = cv2.arcLength(c, True)
 approx = cv2.approxPolyDP(c, .04 * peri, True)
 ``` 
 
-## Enter/Exit waypoints
-This encapsulates the following states 'exit1', 'exit2', 'exit3', 'enter1', 'enter2', and 'enter3'. These states are waypoint states used to enter and exit the off-ramp area. Given a location on the map each state sends a goal and waits for the turtlebot to safely complete its task.
+## Enter/Exit Waypoints
+Encapsulates the following states 'exit1', 'exit2', 'exit3', 'enter1', 'enter2', and 'enter3'. These states are waypoint states used to enter and exit the off-ramp area. Given a location on the map each state sends a goal and waits for the turtlebot to safely complete its task.
 
 At the beginning of 'exit1' state, localization is performed by publishing a position and orientation to the /initialpose topic and performing a quick rotation to increase accuracy in estimated pose.
 ```python
@@ -78,3 +78,5 @@ At the beginning of 'exit1' state, localization is performed by publishing a pos
         self.initpos.publish(start)
 ``` 
 
+##Shape Waypoints
+Encapsulates the following states 'six', 'seven', and 'eight'. For each Shape Waypoint state a map frame goal is published, once completed Shape Detection is performed to find the green shape that was saved from Location 2.
