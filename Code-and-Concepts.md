@@ -79,4 +79,4 @@ At the beginning of 'exit1' state, localization is performed by publishing a pos
 ``` 
 
 ## Shape Waypoints
-Encapsulates the following states 'six', 'seven', and 'eight'. For each Shape Waypoint state a map frame goal is published, once completed Shape Detection is performed to find the green shape that was saved from Location 2.
+Encapsulates the following states 'six', 'seven', and 'eight'. For each Shape Waypoint state a goal location is published, once completed Shape Detection is performed to find the green shape that was saved from Location 2.
