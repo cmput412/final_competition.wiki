@@ -72,7 +72,7 @@ At the beginning of 'exit1' state, localization is performed by publishing a pos
    start = PoseWithCovarianceStamped()
         start.header.frame_id = 'map'
         start.pose.pose.position.x = 0.153
-        ...
+        ...                                      # placeholder for purpose of report
         start.pose.pose.orientation.x = 0
         ...
         self.initpos.publish(start)
