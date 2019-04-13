@@ -82,4 +82,6 @@ At the beginning of 'exit1' state, localization is performed by publishing a pos
 Encapsulates the following states 'six', 'seven', and 'eight'. For each Shape Waypoint state a goal location is published, once completed Shape Detection is performed to find the green shape that was saved from Location 2.
 
 ## Check AR Waypoints
-Encapsulates the following states 'checkAR1', 'checkAR2','checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is published, once completed AR Detection is performed using /ar_pose_marker topic. Depending on if a AR tag is present and the AR tags marker id see if parking stall contains either the box or the goal location.
+Encapsulates the following states 'checkAR1', 'checkAR2','checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is published, once completed AR Detection is performed using /ar_pose_marker topic. 
+
+The AR marker id's are listed in global variables, BoxAR is a list of the possible box marker id, where as OtherAR is a list of the possible goal marker id. Depending on if a AR tag is present and the AR tags marker id see if parking stall contains either the box or the goal location.
