@@ -85,3 +85,11 @@ Encapsulates the following states 'six', 'seven', and 'eight'. For each Shape Wa
 Encapsulates the following states 'checkAR1', 'checkAR2', 'checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is published, once completed AR Detection is performed using /ar_pose_marker topic. 
 
 The AR marker id's are listed in global variables, BoxAR is a list of the possible box marker id's, whereas OtherAR is a list of the possible goal marker id's. Depending on if a AR tag is present and the AR tags marker id see if parking stall contains either the box or the goal location.
+
+## Side Box
+The Side Box state takes into account the location of the box and the location of the goal and determines which side of box to align itself on. If `BoxSpot<BoxGoal` go to left side of box, if `BoxSpot>BoxGoal` go to right side of box. Once determined a goal location is published.
+
+## Push Box
+The Push Box state pushes for a set time dependent on how far the box is from the goal, approximately four seconds for each box away. Once in the parking stall the turtlebot signals completion with sound and led, then transitions to exit. 
+
+
