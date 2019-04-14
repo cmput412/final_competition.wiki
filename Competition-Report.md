@@ -1,5 +1,11 @@
-# CMPUT 412 Competition 4/5 Report
 ## Authors: Revan MacQueen, Jordan McCarthy
+## Contents
+[[https://github.com/username/repository/blob/master/img/octocat.png| alt= Purpose and Prerequisites]]
+
+
+
+
+
 
 # Purpose and Prerequisites
 ## Purpose
