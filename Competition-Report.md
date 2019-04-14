@@ -271,6 +271,24 @@ Encapsulates the following states 'six', 'seven', and 'eight'. For each Shape Wa
 
 ## Check AR Waypoints
 Encapsulates the following states 'checkAR1', 'checkAR2', 'checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is predetermined and the robot goes to that location by using the ROS navigation stack, once completed AR Detection is performed using /ar_pose_marker topic. 
+```python
+ def alvarCallback(self, msg):
+        global objectives, BoxGoal, OtherAR, BoxAR, BoxSpot
+        if self.readTime and 'ar_tag' in objectives:
+            try:          
+                marker = msg.markers[0]
+                if marker.id != 0:
+                    if marker.id in OtherAR:
+                        BoxGoal = self.name[-1]             # a integer representing parking stall location
+                        self.tagLocated = 1
+                        self.color = 1
+                    elif marker.id in BoxAR:
+                        BoxSpot = self.name[-1]
+                        self.tagLocated = 1
+                        self.color = 3
+            except:
+                pass
+```
 
 The AR marker id's are listed in global variables, BoxAR is a list of the possible box marker id's, whereas OtherAR is a list of the possible goal marker id's. Depending on if a AR tag is present and the AR tags marker id see if parking stall contains either the box or the goal location.
 
