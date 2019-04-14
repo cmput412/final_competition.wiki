@@ -2,6 +2,10 @@
 ## Contents
 [Purpose and  Prerequisites](https://github.com/cmput412/final_competition/wiki/Competition-Report#purpose-and-prerequisites)
 
+[Execution](https://github.com/cmput412/final_competition/wiki/Competition-Report#execution)
+
+
+
 
 
 
