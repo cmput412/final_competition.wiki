@@ -120,8 +120,6 @@ NOTE: if you choose to remap, the way points at the start of the StateMachine.py
 To run our system, launch the following nodes after connecting your computer to the mobile base, Xtion Pro and USB camera (from the root directory of this repo).
 
 
-
-
 ```
 cp my_map.yaml my_map.pgm /tmp
 roscore
@@ -137,6 +135,8 @@ chmod u+x StateMachine.py
 ```
 
 NOTE: you may need to change video0 in usb.launch to video1 depending on whether your computer starts the webcam as the usb camera.
+
+NOTE: you may also need to adjust the inflation radius for the local cost map down in rqt.
 
 # Course
 
@@ -264,21 +264,21 @@ self.client.wait_for_result()
 At the beginning of 'exit1' state, localization is performed by publishing a position and orientation to the /initialpose topic and performing a quick rotation to increase accuracy in estimated pose.
 
 ```python
-   self.initpos = rospy.Publisher('/initialpose', PoseWithCovarianceStamped, queue_size=10)
-   start = PoseWithCovarianceStamped()
-        start.header.frame_id = 'map'
-        start.pose.pose.position.x = 0.153
-        ...                                      # placeholder for purpose of report
-        start.pose.pose.orientation.x = 0
-        ...
-        self.initpos.publish(start)
+self.initpos = rospy.Publisher('/initialpose', PoseWithCovarianceStamped, queue_size=10)
+start = PoseWithCovarianceStamped()
+start.header.frame_id = 'map'
+start.pose.pose.position.x = 0.153
+...                                      # placeholder for purpose of report
+start.pose.pose.orientation.x = 0
+...
+self.initpos.publish(start)
 ``` 
 
 ## Shape Waypoints
 Encapsulates the following states 'six', 'seven', and 'eight'. For each Shape Waypoint state a goal location is published, and once the robot has reached that location, Shape Detection is performed to find the green shape that was saved from Location 2. This shape detection is performed exactly the same way as the Read Shape state.
 
 ## Check AR Waypoints
-Encapsulates the following states 'checkAR1', 'checkAR2', 'checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is predetermined and the robot goes to that location by using the ROS navigation stack, once completed AR Detection is performed using /ar_pose_marker topic. 
+Encapsulates the following states 'checkAR1', 'checkAR2', 'checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is predetermined and the robot goes to that location by using the ROS navigation stack, once completed AR Detection is performed using /ar_pose_marker topic. A timer is set for 2 seconds during which the alvarCallback looks for any AR tags present. 
 ```python
  def alvarCallback(self, msg):
         global objectives, BoxGoal, OtherAR, BoxAR, BoxSpot
