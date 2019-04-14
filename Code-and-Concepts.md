@@ -1,7 +1,7 @@
 # Code and Concepts
 
 ## Overview
-Click here to see the robot in action: """ToDo"""
+Click here to see the robot in action: https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop
 
 Our system is summarized by the following state diagram:
 ![State Machine](https://github.com/cmput412/final_competition/blob/master/StateMachine.png)
