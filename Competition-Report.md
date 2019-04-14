@@ -4,15 +4,7 @@
 
 [Execution](https://github.com/cmput412/final_competition/wiki/Competition-Report#execution)
 
-
-
-
-
-
-
-
-
-
+[Code and Concepts](https://github.com/cmput412/final_competition/wiki/Competition-Report#code-and-concepts)
 
 # Purpose and Prerequisites
 ## Purpose
@@ -177,6 +169,10 @@ Example of shape to look for:
 
 ## Overview
 Click here to see the robot in action: https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop
+
+<a href=" https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop
+" target="_blank"><img src=" https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 Our system is summarized by the following state diagram:
 ![State Machine](https://github.com/cmput412/final_competition/blob/master/StateMachine.png)
