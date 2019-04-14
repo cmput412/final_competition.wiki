@@ -168,17 +168,20 @@ Example of shape to look for:
 # Code and Concepts
 
 ## Overview
-Click here to see the robot in action: https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop
+### Video
+Click here to see the robot in action:
 
 <a href=" https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop  
 " target="_blank"><img src=" http://img.youtube.com/vi/5XsuE7OAziA/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" width="500" height="500" border="10" /></a>
 
+### State Diagram
 Our system is summarized by the following state diagram:
 ![State Machine](https://github.com/cmput412/final_competition/blob/master/StateMachine.png)
 
 Most of the states are fairly self explanatory (sleepstate, turn90, turn180 etc.) but a few warrant some explanation. The specific transitions between states are determined by a counter which is incremented each time a red line is encountered. Additionally, the long sequence of states (exit1 -> exit2 -> exit3 ...) correspond to the traversal of the "parking lot" area. These correspond to the waypoint state, which will be explained later.
 
+### Description of System
 ## Line Follow
 The most important part of the line follow state is the image callback, which computes a centroid of the white part of the image. The robot then follows this centroid with the help of a PID controller
 
