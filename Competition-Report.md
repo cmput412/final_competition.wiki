@@ -1,6 +1,7 @@
 ## Authors: Revan MacQueen, Jordan McCarthy
 ## Contents
-[[https://github.com/cmput412/final_competition/wiki/Competition-Report#purpose-and-prerequisites| alt= Purpose and Prerequisites]]
+[Purpose and  Prerequisites](https://github.com/cmput412/final_competition/wiki/Competition-Report#purpose-and-prerequisites)
+
 
 
 
