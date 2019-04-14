@@ -170,8 +170,8 @@ Example of shape to look for:
 ## Overview
 Click here to see the robot in action: https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop
 
-<a href=" https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop
-" target="_blank"><img src=" https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop/0.jpg" 
+<a href=" https://www.youtube.com/watch?v=5XsuE7OAziA&app=desktop  
+" target="_blank"><img src=" http://img.youtube.com/vi/5XsuE7OAziA/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 Our system is summarized by the following state diagram:
