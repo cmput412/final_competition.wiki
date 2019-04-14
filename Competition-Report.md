@@ -135,6 +135,9 @@ cd ../src/
 chmod u+x StateMachine.py
 ./StateMachine.py
 ```
+
+NOTE: you may need to change video0 in usb.launch to video1 depending on whether your computer starts the webcam as the usb camera.
+
 # Course
 
 The robot will now run, provided it's on an appropriate course. The robot is current programmed to run the following:
