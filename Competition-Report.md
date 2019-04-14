@@ -118,7 +118,12 @@ NOTE: if you choose to remap, the way points at the start of the StateMachine.py
 
 ## Running the System
 To run our system, launch the following nodes after connecting your computer to the mobile base, Xtion Pro and USB camera (from the root directory of this repo).
+
+
+
+
 ```
+cp my_map.yaml my_map.pgm /tmp
 roscore
 roslaunch turtlebot_bringup minimal.launch
 roslaunch turtlebot_bringup 3dsensor.launch
