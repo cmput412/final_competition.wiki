@@ -240,6 +240,19 @@ approx = cv2.approxPolyDP(c, .04 * peri, True)
 ## Enter/Exit Waypoints
 Encapsulates the following states 'exit1', 'exit2', 'exit3', 'enter1', 'enter2', and 'enter3'. These states are waypoint states used to enter and exit the off-ramp area. Given a location on the map each state sends a goal and waits for the turtlebot to safely complete its task.
 
+```python
+# Goal Creation
+self.client = actionlib.SimpleActionClient('move_base', MoveBaseAction)
+self.goal = MoveBaseGoal()
+self.goal.target_pose.header.frame_id = 'map'
+...                          # placeholder for purpose of report
+self.goal.target_pose.pose.orientation.x = orientation[0]
+...
+# Goal sent
+self.client.send_goal(self.goal)
+self.client.wait_for_result()      
+```
+
 At the beginning of 'exit1' state, localization is performed by publishing a position and orientation to the /initialpose topic and performing a quick rotation to increase accuracy in estimated pose.
 
 ```python
