@@ -272,23 +272,23 @@ self.initpos.publish(start)
 Encapsulates the following states 'six', 'seven', and 'eight'. For each Shape Waypoint state a goal location is published, and once the robot has reached that location, Shape Detection is performed to find the green shape that was saved from Location 2. This shape detection is performed exactly the same way as the Read Shape state.
 
 ## Check AR Waypoints
-Encapsulates the following states 'checkAR1', 'checkAR2', 'checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is predetermined and the robot goes to that location by using the ROS navigation stack. Once there, AR Detection is performed using /ar_pose_marker topic. A timer is set for 2 seconds during which the alvarCallback looks for any AR tags present. 
+Encapsulates the following states 'checkAR1', 'checkAR2', 'checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is predetermined and the robot goes to that location by using the ROS navigation stack. Once there, AR Detection is performed using /ar_pose_marker topic. A timer is set for 2 seconds during which the alvarCallback looks for any AR tags present. The important code for the callback is below:
 
 ```python
  def alvarCallback(self, msg):
         global objectives, BoxGoal, OtherAR, BoxAR, BoxSpot
         if self.readTime and 'ar_tag' in objectives:
             try:          
-                marker = msg.markers[0]
+                marker = msg.markers[0]                     # Get the marker id
                 if marker.id != 0:
-                    if marker.id in OtherAR:
+                    if marker.id in OtherAR:                # If id is the tag location set
                         BoxGoal = self.name[-1]             # a integer representing parking stall location
-                        self.tagLocated = 1
-                        self.color = 1
-                    elif marker.id in BoxAR:
-                        BoxSpot = self.name[-1]
-                        self.tagLocated = 1
-                        self.color = 3
+                        self.tagLocated = 1                 # Flag to exit callback in execute function
+                        self.color = 1                      # color to show
+                    elif marker.id in BoxAR:                # If id is the box tag set
+                        BoxSpot = self.name[-1]             # a integer representing parking stall location
+                        self.tagLocated = 1                 # Flag to exit callback in execute function
+                        self.color = 3                      # color to show
             except:
                 pass
 ```
