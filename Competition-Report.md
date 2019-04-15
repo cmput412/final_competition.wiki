@@ -93,12 +93,6 @@ rosbag record -O data.bag /scan /tf
 ```
 Now drive the robot about the course to record the details in the rosbag. Driving as slow as possible will result in the highest quality map. Once you're done with mapping, press Ctrl-C in the terminal window to quit the mapping process.  
 
-Now, run the following to start gmapping:
-
-```
-rosrun gmapping slam_gmapping
-```
-
 And lastly, set map generation parameters (you may need to change these to get an optimal map)
 ```
 rosparam set /slam_gmapping/angularUpdate 0.1
