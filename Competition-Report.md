@@ -261,7 +261,7 @@ self.client.send_goal(self.goal)
 self.client.wait_for_result()      
 ```
 
-At the beginning of 'exit1' state, localization is performed by publishing a position and orientation to the /initialpose topic and performing a quick rotation to increase accuracy in estimated pose.
+At the beginning of 'exit1' state, localization is performed by publishing a position and orientation to the /initialpose topic and performing a quick rotation to increase accuracy in estimated pose. The code for this localization is below.
 
 ```python
 self.initpos = rospy.Publisher('/initialpose', PoseWithCovarianceStamped, queue_size=10)
@@ -278,7 +278,8 @@ self.initpos.publish(start)
 Encapsulates the following states 'six', 'seven', and 'eight'. For each Shape Waypoint state a goal location is published, and once the robot has reached that location, Shape Detection is performed to find the green shape that was saved from Location 2. This shape detection is performed exactly the same way as the Read Shape state.
 
 ## Check AR Waypoints
-Encapsulates the following states 'checkAR1', 'checkAR2', 'checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is predetermined and the robot goes to that location by using the ROS navigation stack, once completed AR Detection is performed using /ar_pose_marker topic. A timer is set for 2 seconds during which the alvarCallback looks for any AR tags present. 
+Encapsulates the following states 'checkAR1', 'checkAR2', 'checkAR3', 'checkAR4', and 'checkAR5'. For each check AR Waypoint state a goal location is predetermined and the robot goes to that location by using the ROS navigation stack. Once there, AR Detection is performed using /ar_pose_marker topic. A timer is set for 2 seconds during which the alvarCallback looks for any AR tags present. 
+
 ```python
  def alvarCallback(self, msg):
         global objectives, BoxGoal, OtherAR, BoxAR, BoxSpot
@@ -305,7 +306,3 @@ The Side Box state takes into account the location of the box and the location o
 
 ## Push Box
 The Push Box state pushes for a set time dependent on how far the box is from the goal, approximately four seconds for each box away. Once in the parking stall the turtlebot signals completion with sound and led, then transitions to exit Location 4. 
-
-
-
-  
