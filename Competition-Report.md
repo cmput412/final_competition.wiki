@@ -116,8 +116,6 @@ Now you should have two files: map.pgm and map.yaml. Rename these to my_map.pgm 
 
 NOTE: if you choose to remap, the way points at the start of the StateMachine.py file will need to changed. 
 
-More about mapping in chapters 9 and 10 [here] (http://marte.aslab.upm.es/redmine/files/dmsf/p_drone-testbed/170324115730_268_Quigley_-_Programming_Robots_with_ROS.pdf)
-
 ## Running the System
 To run our system, launch the following nodes after connecting your computer to the mobile base, Xtion Pro and USB camera (from the root directory of this repo).
 
