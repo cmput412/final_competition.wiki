@@ -83,7 +83,10 @@ Follow the steps at https://imgur.com/a/PCgm7YN to configure your system
 
 # Execution
 ## Mapping
-Before using our system, you need to map out the area. To do this, launch your robot system with the following nodes (after you've connected a logitech wireless controller):
+
+Our system makes user of AMCL and the ROS navigation stack. This requires the area the robot is operating to be mapped out. We have included default map files in the repo, but if you wish to use the system on another course, you'll need to map it out first. If you're running the system on the default course, ignore this part.
+
+To create a map, launch your robot system with the following nodes (after you've connected a logitech wireless controller):
 ```
 roscore
 roslaunch turtlebot_bringup minimal.launch
@@ -106,13 +109,12 @@ rosparam set /slam_gmapping/ymin -20.0
 
 rosrun gmapping slam_gmapping
 ```
-Now you should have two files: map.pgm and map.yaml. Rename these to my_map.pgm and my_map.yaml and copy them to /tmp to use them with our system. However, we have included these two files in the repo if you're running the robot on the default course.
+Now you should have two files: map.pgm and map.yaml. Rename these to my_map.pgm and my_map.yaml and copy them to /tmp to use them with our system. 
 
 NOTE: if you choose to remap, the way points at the start of the StateMachine.py file will need to changed. 
 
 ## Running the System
 To run our system, launch the following nodes after connecting your computer to the mobile base, Xtion Pro and USB camera (from the root directory of this repo).
-
 
 ```
 cp my_map.yaml my_map.pgm /tmp
