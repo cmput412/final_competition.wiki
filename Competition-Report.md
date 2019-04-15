@@ -83,7 +83,7 @@ Follow the steps at https://imgur.com/a/PCgm7YN to configure your system
 
 # Execution
 ## Mapping
-Before using our system, you need to map out the area. To do this, launch your robot system with the following nodes:
+Before using our system, you need to map out the area. To do this, launch your robot system with the following nodes (after you've connected a logitech wireless controller):
 ```
 roscore
 roslaunch turtlebot_bringup minimal.launch
